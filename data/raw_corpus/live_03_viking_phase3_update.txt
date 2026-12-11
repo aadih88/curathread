@@ -1,0 +1,10 @@
+TARGET: VK2735
+CLAIM_TYPE: TRIAL_PHASE
+DATE: 2026-05-19
+POLARITY: Positive
+RELATION: SUPERSEDES
+DIMENSION: Phase 3 Advancement
+SOURCE: Viking Therapeutics Press Release
+TITLE: Viking Therapeutics Initiates Phase 3 VANQUISH Trial for Oral & SubQ VK2735
+
+Viking Therapeutics (CEO Brian Lian) announced the initiation of the Phase 3 VANQUISH registration program for VK2735 (GLP-1/GIP dual agonist) in Obesity, superseding prior Phase 2 VENTURE status following FDA End-of-Phase-2 alignment.

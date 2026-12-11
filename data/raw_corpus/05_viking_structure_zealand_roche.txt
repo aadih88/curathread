@@ -1,0 +1,17 @@
+SOURCE: Public Biotech Filings, ADA 2025 & EASL 2025 MASH/Obesity Abstracts
+DATE: 2026-01-15
+
+1. Viking Therapeutics (VKTX) — CEO: Brian Lian
+- VK2735: Dual GLP-1/GIP receptor agonist evaluated in both Weekly Subcutaneous (VENTURE Phase 2, up to 14.7% weight loss at 13 weeks) and Oral Tablet formulations (Phase 2 VENTURE-Oral).
+- Indications: Obesity and MASH.
+
+2. Structure Therapeutics (GPCR) — CEO: Raymond Stevens
+- Aleniglipron (GSBR-1290): Oral Small Molecule GLP-1 agonist in Phase 2b ACCESS trial (NCT06693843) for Obesity.
+- 2025-06-03 (ADA 2025): Presented 6.2% placebo-adjusted weight loss at 12 weeks in Phase 2a with tablet formulation optimization.
+
+3. Zealand Pharma (ZEAL) — CEO: Adam Steensberg
+- Survodutide (with Boehringer Ingelheim): Weekly Subcutaneous GLP-1/Glucagon dual agonist in Phase 3 SYNCHRONIZE for Obesity and Phase 3 LIVERAGE for MASH after 83% MASH improvement in Phase 2.
+
+4. Roche / Carmot Therapeutics (RHHBY) — CEO: Thomas Schinecker
+- CT-996: Oral Small Molecule GLP-1 agonist (Phase 1b, 6.1% placebo-adjusted weight loss at 4 weeks).
+- CT-388: Weekly Subcutaneous GLP-1/GIP dual agonist in Phase 2 for Obesity.

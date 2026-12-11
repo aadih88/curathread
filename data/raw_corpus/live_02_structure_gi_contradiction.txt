@@ -1,0 +1,10 @@
+TARGET: Aleniglipron
+CLAIM_TYPE: SAFETY
+DATE: 2026-05-04
+POLARITY: Risk
+RELATION: CONTRADICTS
+DIMENSION: GI Tolerability & Discontinuation
+SOURCE: GPCR Q1 2026 10-Q & Analyst Call
+TITLE: Aleniglipron High-Dose Cohort Shows Elevated Titration Discontinuations
+
+While earlier ADA conference summaries highlighted clean tolerability for Aleniglipron (GSBR-1290), Structure Therapeutics' Q1 2026 regulatory update disclosed higher-than-expected nausea and vomiting dropouts in the rapid-titration 120 mg arm, requiring slower 4-week step-up dosing in Phase 2b.

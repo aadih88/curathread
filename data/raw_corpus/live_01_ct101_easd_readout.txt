@@ -1,0 +1,10 @@
+TARGET: CT-101
+CLAIM_TYPE: TRIAL_PHASE
+DATE: 2026-04-18
+POLARITY: Positive
+RELATION: SUPERSEDES
+DIMENSION: Clinical Progression
+SOURCE: EASD 2026 Late-Breaking Abstract #LB-09
+TITLE: CT-101 Advances to Phase 2b Dose-Ranging in Obesity and MASH
+
+At EASD 2026, CuraBio Therapeutics announced that CT-101 (Oral GLP-1/GIP Dual Agonist) has completed Phase 2a enrollment and formally initiated Phase 2b (CURA-MASH-2B), featuring a 24-week MASH fibrosis and weight-loss co-primary endpoint after achieving 12.8% mean weight loss in the 2a completer cohort.

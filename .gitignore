@@ -1,0 +1,31 @@
+# Python & uv virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Test & linter caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Transient Relate lock / WAL files (keep data/pharma_intel.rl tracked!)
+*.rl.lock
+*.rl.wal
+*.rl-shm
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

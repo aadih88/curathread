@@ -1,0 +1,9 @@
+SOURCE: CuraThread Internal Clinical Tracker & ADA 2025 Abstract #1042
+DATE: 2025-06-21
+ENTITY: CT-101
+COMPANY: CuraBio Therapeutics (Focal Sponsor)
+
+CT-101 is an oral small-molecule GLP-1/GIP dual receptor agonist in development for Obesity and MASH (Metabolic Dysfunction-Associated Steatohepatitis).
+- 2024-03-15 (Phase 1 SAD/MAD): CT-101 completed Phase 1 healthy volunteer dosing with favorable oral bioavailability and once-daily PK profile.
+- 2025-06-21 (Phase 2a Obesity & MASH): CT-101 advanced to Phase 2a (NCT06101204, "CURA-OBESE-2"), demonstrating 11.4% placebo-adjusted weight loss at 16 weeks and early liver fat reduction (-34% MRI-PDFF) in MASH patients.
+- Safety Note: Mild-to-moderate nausea (18%) observed during Week 1-2 titration; 3.2% GI discontinuation rate.

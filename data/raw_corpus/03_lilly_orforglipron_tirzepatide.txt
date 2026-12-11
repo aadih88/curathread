@@ -1,0 +1,13 @@
+SOURCE: Eli Lilly Q4 2025 Earnings Call & EASD 2025 Oral GLP-1 Symposium
+DATE: 2026-01-29
+COMPANY: Eli Lilly (LLY)
+CEO: David Ricks
+
+1. Orforglipron (Oral Small Molecule GLP-1 Receptor Agonist):
+- Evaluated in Phase 3 ACHIEVE / ATTAIN trials (NCT05869903) for Obesity and Type 2 Diabetes under CEO David Ricks.
+- 2025-09-17 (EASD 2025): Orforglipron achieved 14.7% mean weight reduction at 36 weeks in Phase 2/3 extension with no food-or-water restrictions.
+- Cross-Source Tension: While conference presentations emphasized convenient once-daily oral dosing, Q4 earnings commentary noted competitive pressure on early-titration GI tolerability (nausea/vomiting) and 2026 commercial launch readiness.
+
+2. Tirzepatide / Zepbound (Weekly Subcutaneous GLP-1/GIP Dual Agonist):
+- Approved for Obesity and T2D; Phase 2 SYNERGY-NASH data demonstrated up to 51.8% fibrosis improvement without worsening of MASH.
+- Commercial uptake remains strong with expanding payer coverage across US employer plans.

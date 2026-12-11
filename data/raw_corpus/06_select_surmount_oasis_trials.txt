@@ -1,0 +1,12 @@
+SOURCE: Landmark GLP-1 Registration Trials & ACC 2024 / NEJM Publications
+DATE: 2025-11-15
+
+1. Semaglutide (Novo Nordisk):
+- STEP-1 (NCT03548935): 14.9% mean weight loss at 68 weeks in obesity.
+- SELECT (NCT03574597, ACC 2024): 20% reduction in MACE (major adverse cardiovascular events) in overweight/obese adults without diabetes.
+- OASIS-1 (NCT05035095): Oral semaglutide 50 mg achieved 15.1% weight loss at 68 weeks, corroborating oral peptide efficacy despite high-API manufacturing requirements.
+
+2. Tirzepatide (Eli Lilly):
+- SURMOUNT-1 (NCT04184622): Up to 20.9% mean weight loss at 72 weeks.
+- SURMOUNT-2 (NCT04657003): 14.7% weight loss in obesity with Type 2 Diabetes.
+- SYNERGY-NASH (NCT04166773): Up to 51.8% fibrosis improvement in MASH without worsening.

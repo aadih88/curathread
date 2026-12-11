@@ -1,0 +1,13 @@
+SOURCE: Next-Gen Metabolic Pipeline Filings (Lilly, Novo Nordisk, Roche/Carmot)
+DATE: 2026-01-20
+
+1. Retatrutide (Eli Lilly — Triple GLP-1/GIP/Glucagon Agonist):
+- Phase 2 obesity data showed 24.2% weight loss at 48 weeks; advancing in Phase 3 TRIUMPH program.
+- R&D Lead: Dan Skovronsky (CSO, Eli Lilly).
+
+2. CagriSema (Novo Nordisk — GLP-1 / Amylin Combination):
+- Phase 3 REDEFINE-1 reported 22.7% weight loss for completers, though headline ~20.4% efficacy fell slightly below 25% street expectations, creating a cross-source valuation/efficacy debate.
+- R&D Lead: Marcus Schindler (CSO, Novo Nordisk).
+
+3. CT-388 (Roche / Carmot — Weekly SubQ GLP-1/GIP):
+- Phase 1b/2 showed 18.8% placebo-adjusted weight loss at 24 weeks; progressing in Phase 2.

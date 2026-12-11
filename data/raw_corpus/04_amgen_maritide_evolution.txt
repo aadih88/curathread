@@ -1,0 +1,10 @@
+SOURCE: Amgen Investor Relations, ObesityWeek 2025 & Q1 2026 Clinical Update
+DATE: 2026-02-12
+COMPANY: Amgen (AMGN)
+CEO: Robert Bradway
+
+MariTide (maridebart cafraglutide / AMG 133) — Monthly Injectable GLP-1R Agonist / GIPR Antagonist:
+- 2024-05-02 (Phase 2 Recruiting): Amgen highlighted encouraging interim Phase 2 progress for monthly MariTide in Obesity.
+- 2024-11-26 (Phase 2 Topline Readout): MariTide delivered up to ~20% average weight loss at 52 weeks with monthly or less frequent dosing in Phase 2 (NCT05669599).
+- 2025-03-10 (Phase 3 MARITIME Initiation): Amgen initiated the Phase 3 MARITIME program across obesity and cardiometabolic comorbidities.
+- Cross-Source Contradiction (Efficacy/Dosing vs. Tolerability): ObesityWeek 2025 poster emphasized durable monthly weight loss and potential for quarterly maintenance, whereas Q1 2026 investor Q&A highlighted ~11% GI-related discontinuation in non-titrated cohorts, prompting multi-step dose-escalation arms in Phase 3.
