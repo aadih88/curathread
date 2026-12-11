@@ -30,11 +30,11 @@ CuraThread anchors on a fictional focal pipeline asset (**CT-101**, an oral GLP-
 
 ```mermaid
 flowchart LR
-    Feed["Market Feed / data/raw_corpus"] --> Ingest["ingest.py (LLM or Deterministic)"]
-    Ingest -->|"SUPERSEDES / CONTRADICTS"| Store[("Relate Single-File Store: data/pharma_intel.rl")]
-    Store -->|"Cypher 25 + claim_embedding SEARCH"| Ask["Ask CuraThread & Landscape Radar"]
-    Store -->|"Open CONTRADICTS"| Curator["Needs Attention (Human Curator)"]
-    Curator -->|"Persists SUPERSEDES"| Store
+    Feed[Market Feed and Raw Corpus] --> Ingest[Claim Extractor]
+    Ingest -->|SUPERSEDES or CONTRADICTS| Store[Relate Single-File Store]
+    Store -->|Cypher 25 and Vector SEARCH| Ask[Ask CuraThread and Radar]
+    Store -->|Open CONTRADICTS| Curator[Human Curator Triage]
+    Curator -->|Persists SUPERSEDES| Store
 ```
 
 ## Setup and run
